@@ -6,6 +6,11 @@ It covers the parts that only bite once the video has to sit behind text: gettin
 
 A supplement to `higgsfield-generate`, not a replacement - that skill covers model selection and prompt style.
 
+## Example
+
+The hero background on [etuda.app](https://etuda.app) was made with this pipeline: a still, animated from that still, looped, and encoded to 1.3MB.
+The headline and nav sitting over it are tagged with `data-contrast` and checked by the script below.
+
 ## Install
 
 ```bash
