@@ -30,11 +30,13 @@ Or just ask Claude:
 
 ## Using it
 
-Describe the job and Claude loads the skill on its own:
+Name the skill, then say what you are making and where it goes.
 
-> Turn the hero image on the landing page into a looping background video
+> `/still-to-web-video` animate src/assets/hero.jpg into the landing page hero, 3:4, slow drift in the trees, headline sits over the top left. Serving on localhost:4200
 
-Or call it by name: `/still-to-web-video`
+The name alone is not enough - it needs the source still, the aspect ratio the hero crops to, and the page URL, because the last step measures text contrast against the real page.
+
+Claude also loads the skill on its own if you just describe the job in those terms.
 
 ## Contrast checker
 
