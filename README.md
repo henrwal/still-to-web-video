@@ -24,6 +24,18 @@ The real encoded output is [`examples/hero-loop.mp4`](examples/hero-loop.mp4) - 
 git clone https://github.com/henrwal/still-to-web-video.git ~/.claude/skills/still-to-web-video
 ```
 
+Or just ask Claude:
+
+> Add the skill at https://github.com/henrwal/still-to-web-video
+
+## Using it
+
+Describe the job and Claude loads the skill on its own:
+
+> Turn the hero image on the landing page into a looping background video
+
+Or call it by name: `/still-to-web-video`
+
 ## Contrast checker
 
 `scripts/check-contrast.mjs` ships with the skill and runs standalone.
