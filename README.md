@@ -16,7 +16,7 @@ Each scene starts as a still, is animated from that still, and the scenes are cu
 | <img src="examples/still-piano.jpg" width="320" alt="Still: a person at an upright piano by a window"> | <img src="examples/hero-loop.gif" width="320" alt="The finished hero loop, four scenes"> |
 
 The GIF is a reduced preview at 300px and 8fps.
-The real encoded output is [](examples/hero-loop.mp4) - 720x960, 24fps, 11s, 1.3MB, which is the sub-3MB target the skill argues for.
+The real encoded output is [`examples/hero-loop.mp4`](examples/hero-loop.mp4) - 720x960, 24fps, 11s, 1.3MB, which is the sub-3MB target the skill argues for.
 
 ## Install
 
