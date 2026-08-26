@@ -8,8 +8,15 @@ A supplement to `higgsfield-generate`, not a replacement - that skill covers mod
 
 ## Example
 
-The hero background on [etuda.app](https://etuda.app) was made with this pipeline: a still, animated from that still, looped, and encoded to 1.3MB.
-The headline and nav sitting over it are tagged with `data-contrast` and checked by the script below.
+The hero background on [etuda.app](https://etuda.app) was made with this pipeline.
+Each scene starts as a still, is animated from that still, and the scenes are cut together into an 11 second loop encoded to 1.3MB.
+
+| A source still | The finished hero |
+|---|---|
+| <img src="examples/still-piano.jpg" width="320" alt="Still: a person at an upright piano by a window"> | <img src="examples/hero-loop.gif" width="320" alt="The finished hero loop, four scenes"> |
+
+The GIF is a reduced preview at 300px and 8fps.
+The real encoded output is [](examples/hero-loop.mp4) - 720x960, 24fps, 11s, 1.3MB, which is the sub-3MB target the skill argues for.
 
 ## Install
 
